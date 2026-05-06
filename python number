@@ -1,0 +1,4 @@
+a=int(input("Enter any num: "))
+for i in a :
+    if a.count(1)+1:
+        print(1.  is reprated .a.count.(i).lines)
